@@ -1,5 +1,15 @@
 # @hozo/charts
 
+## 0.13.0
+
+### Patch Changes
+
+- Updated dependencies [[`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb)]:
+  - @hozo/behaviors@0.13.0
+  - @hozo/semantics@0.13.0
+  - @hozo/engine@0.13.0
+  - @hozo/svg@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

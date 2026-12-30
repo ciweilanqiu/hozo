@@ -1,5 +1,37 @@
 # @hozo/ui
 
+## 0.13.0
+
+### Minor Changes
+
+- [#3179](https://github.com/iray-tno/hozo/pull/3179) [`5abf2c7`](https://github.com/iray-tno/hozo/commit/5abf2c74e62d8ee03f34c730417674c2e7cdc694) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `CodeDiff` component and pure diff helpers (`parseUnifiedDiff`, `diffTextLines`, `splitHunkRows`, `summarizeDiff`) for reviewable unified and split diffs on Web and React Native.
+
+- [#3181](https://github.com/iray-tno/hozo/pull/3181) [`ff9e44d`](https://github.com/iray-tno/hozo/commit/ff9e44df896c3ab0782bf4f433c64d594e18b7a6) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `DataGrid` editable data grid component and pure grid state/history/TSV helpers for Web and React Native.
+
+- [#3170](https://github.com/iray-tno/hozo/pull/3170) [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e) Thanks [@iray-tno](https://github.com/iray-tno)! - React Native: classes passed to an `Alert`, or to a component of your own that is a `View` around `{children}`, now reach every `Text` inside it. Before, the component's own text classes won: with `const Box = ({ children, className }) => <View className={cx('text-white', className)}>{children}</View>` in another file, `<Box className="text-red-500"><Text>Late</Text></Box>` was white.
+  
+  A `Text`'s own classes still win. Package manifests gain an optional `publishesText`, which an older compiler rejects, so update every `@hozo/*` package together. A component library that writes its own manifest needs no change; writing it again gives its callers the same fix.
+
+- [#3182](https://github.com/iray-tno/hozo/pull/3182) [`c557ab6`](https://github.com/iray-tno/hozo/commit/c557ab687e025a59f8a73c2e8d3c98d207be0888) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `ImageAnnotator` pin and region annotation component and normalized geometry helpers for Web and React Native.
+
+- [#3206](https://github.com/iray-tno/hozo/pull/3206) [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e) Thanks [@iray-tno](https://github.com/iray-tno)! - An uncompiled `Pressable` on the Web keeps the `tabIndex` it is given, as a compiled one does; it was always 0. `View` takes `onFocus`, `onBlur` and `onKeyDown`, and `Checkbox` takes `ref` and `tabIndex`.
+
+- [#3180](https://github.com/iray-tno/hozo/pull/3180) [`d28a0e4`](https://github.com/iray-tno/hozo/commit/d28a0e45c46a6cee1419227a945774fb567afe58) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `TraceWaterfall` span timeline viewer and pure layout helpers (`layoutTraceWaterfall`, `formatTraceDuration`, `traceScaleTicks`) for Web and React Native.
+
+- [#3204](https://github.com/iray-tno/hozo/pull/3204) [`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb) Thanks [@iray-tno](https://github.com/iray-tno)! - `CodeDiff`, `DataGrid`, `ImageAnnotator`, `ResourceScheduler` and `TraceWaterfall` take their words from `HozoI18nProvider`, and `hozoMessages` has the keys. `@hozo/core` now exports `useHozoMessage`, which resolves one of Hozo's strings, and `englishHozoMessage`, its English for code outside React.
+
+### Patch Changes
+
+- [#3208](https://github.com/iray-tno/hozo/pull/3208) [`d8d638d`](https://github.com/iray-tno/hozo/commit/d8d638db6c580ea56d11e098c713bcd4b8d9b4b1) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `AudioWaveform` (and pure model helpers `layoutAudioWaveform`, `bucketWaveformPeaks`, `formatWaveformTime`, `formatWaveformRange`, `normalizeTimeRange`, `sortWaveformMarkers`, `nextMarkerNumber`, `waveformScaleTicks`) for rendering precomputed amplitude peaks, seeking a playhead, selecting a time range, and managing timestamped markers across Web and React Native.
+
+- [#3193](https://github.com/iray-tno/hozo/pull/3193) [`ea37aa8`](https://github.com/iray-tno/hozo/commit/ea37aa8d3cb9a7fe09bc22efb2ab7d7737a4bace) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `ResourceScheduler` (and pure layout helpers `layoutResourceSchedule`, `computeFreeSlots`, `bookingsOverlap`, `formatScheduleTime`, `formatScheduleRange`) for displaying resource availability, stacked overlapping bookings with conflict indicators, and selectable free time slots across Web and React Native.
+- Updated dependencies [[`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb), [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e), [`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb)]:
+  - @hozo/patterns@0.13.0
+  - @hozo/primitives@0.13.0
+  - @hozo/core@0.13.0
+  - @hozo/typography@0.13.0
+  - @hozo/form@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

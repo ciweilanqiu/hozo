@@ -1,5 +1,29 @@
 # @hozo/compiler
 
+## 0.13.0
+
+### Minor Changes
+
+- [#3202](https://github.com/iray-tno/hozo/pull/3202) [`a7ebeaf`](https://github.com/iray-tno/hozo/commit/a7ebeafe5270a2c82fbf4e3b9a8eaff0948e9d4e) Thanks [@iray-tno](https://github.com/iray-tno)! - React Native: a `View` whose text classes are chosen by a prop now gives them to every `Text` inside it, with its caller's classes over them. Take `const Note = ({ tone, children, className }) => <View className={cx(tone === 'warn' ? 'text-amber-700' : 'text-zinc-700', className)}>{children}</View>` in another file. `<Note className="text-red-500"><Text>Late</Text></Note>` kept the component's colour, and a `Text` drawn by a component of yours, or inside a `Note` whose `tone` is known only at run time, had no colour from it at all.
+  
+  The `NOT_WIRED_ON_NATIVE` warning for such a `View` is gone with it. Text classes under `dark:`, `md:` or a state still reach only a `Text` the compiler can see, and still warn.
+
+- [#3170](https://github.com/iray-tno/hozo/pull/3170) [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e) Thanks [@iray-tno](https://github.com/iray-tno)! - React Native: classes passed to an `Alert`, or to a component of your own that is a `View` around `{children}`, now reach every `Text` inside it. Before, the component's own text classes won: with `const Box = ({ children, className }) => <View className={cx('text-white', className)}>{children}</View>` in another file, `<Box className="text-red-500"><Text>Late</Text></Box>` was white.
+  
+  A `Text`'s own classes still win. Package manifests gain an optional `publishesText`, which an older compiler rejects, so update every `@hozo/*` package together. A component library that writes its own manifest needs no change; writing it again gives its callers the same fix.
+
+- [#3168](https://github.com/iray-tno/hozo/pull/3168) [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb) Thanks [@iray-tno](https://github.com/iray-tno)! - React Native: classes passed to a `Button`, a `Checkbox` or a `Switch` now reach every `Text` inside it, and so do the component's own disabled colours. Before, only bare words took them: `<Button className="text-red-500"><Text>Save</Text></Button>` kept the button's own colour, and a component of your own that draws the label got none of the button's text styles.
+  
+  A `Text`'s own classes still win. This also holds for a component you write on `Pressable`. The compiled output needs `@hozo/primitives` and `@hozo/patterns` of this version, so update every `@hozo/*` package together.
+
+### Patch Changes
+
+- [#3158](https://github.com/iray-tno/hozo/pull/3158) [`193af80`](https://github.com/iray-tno/hozo/commit/193af808e6d6334b11f0651efe12e76be5669844) Thanks [@iray-tno](https://github.com/iray-tno)! - Stop rejecting React Native `accessibilityState` on accessible `View` elements or requiring Web-only `aria-level` on Native `accessibilityRole="header"`, and fix the `ARIA_INCOMPLETE_PATTERN` message wording.
+
+- [#3169](https://github.com/iray-tno/hozo/pull/3169) [`c60d0b9`](https://github.com/iray-tno/hozo/commit/c60d0b9e71ff2fd6f8193626bf1984105da7e61e) Thanks [@iray-tno](https://github.com/iray-tno)! - Report literal URL strings and other scalar literals on NitroUI images and omit the invalid `image` prop. Use a bundled asset or an `ImageLoader` instead. Dynamic sources still pass through.
+
+- [#3160](https://github.com/iray-tno/hozo/pull/3160) [`d8a97a9`](https://github.com/iray-tno/hozo/commit/d8a97a92ad35f089d01465aeedde8990b34e47d9) Thanks [@iray-tno](https://github.com/iray-tno)! - Update the experimental NitroUI target and diagnostics to `nitro-ui-renderer@0.8.0` and `nitro-ui-bundler@0.8.0`. Generated JSX is unchanged. The renderer still lacks accessibility props, so Hozo continues to warn when it drops them.
+
 ## 0.12.0
 
 ### Patch Changes

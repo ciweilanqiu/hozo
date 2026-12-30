@@ -1,5 +1,21 @@
 # @hozo/primitives
 
+## 0.13.0
+
+### Minor Changes
+
+- [#3168](https://github.com/iray-tno/hozo/pull/3168) [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb) Thanks [@iray-tno](https://github.com/iray-tno)! - React Native: classes passed to a `Button`, a `Checkbox` or a `Switch` now reach every `Text` inside it, and so do the component's own disabled colours. Before, only bare words took them: `<Button className="text-red-500"><Text>Save</Text></Button>` kept the button's own colour, and a component of your own that draws the label got none of the button's text styles.
+  
+  A `Text`'s own classes still win. This also holds for a component you write on `Pressable`. The compiled output needs `@hozo/primitives` and `@hozo/patterns` of this version, so update every `@hozo/*` package together.
+
+- [#3206](https://github.com/iray-tno/hozo/pull/3206) [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e) Thanks [@iray-tno](https://github.com/iray-tno)! - An uncompiled `Pressable` on the Web keeps the `tabIndex` it is given, as a compiled one does; it was always 0. `View` takes `onFocus`, `onBlur` and `onKeyDown`, and `Checkbox` takes `ref` and `tabIndex`.
+
+### Patch Changes
+
+- Updated dependencies [[`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb)]:
+  - @hozo/behaviors@0.13.0
+  - @hozo/engine@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

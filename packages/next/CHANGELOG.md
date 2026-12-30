@@ -1,5 +1,17 @@
 # @hozo/next
 
+## 0.13.0
+
+### Patch Changes
+
+- Updated dependencies [[`193af80`](https://github.com/iray-tno/hozo/commit/193af808e6d6334b11f0651efe12e76be5669844), [`a7ebeaf`](https://github.com/iray-tno/hozo/commit/a7ebeafe5270a2c82fbf4e3b9a8eaff0948e9d4e), [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb), [`c60d0b9`](https://github.com/iray-tno/hozo/commit/c60d0b9e71ff2fd6f8193626bf1984105da7e61e), [`d8a97a9`](https://github.com/iray-tno/hozo/commit/d8a97a92ad35f089d01465aeedde8990b34e47d9), [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e)]:
+  - @hozo/compiler@0.13.0
+  - @hozo/patterns@0.13.0
+  - @hozo/primitives@0.13.0
+  - @hozo/tailwind@0.13.0
+  - @hozo/rn-compat@0.13.0
+  - @hozo/engine@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

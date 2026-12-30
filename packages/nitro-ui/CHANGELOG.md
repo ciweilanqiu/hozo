@@ -1,5 +1,15 @@
 # @hozo/nitro-ui
 
+## 0.13.0
+
+### Patch Changes
+
+- [#3169](https://github.com/iray-tno/hozo/pull/3169) [`c60d0b9`](https://github.com/iray-tno/hozo/commit/c60d0b9e71ff2fd6f8193626bf1984105da7e61e) Thanks [@iray-tno](https://github.com/iray-tno)! - Report literal URL strings and other scalar literals on NitroUI images and omit the invalid `image` prop. Use a bundled asset or an `ImageLoader` instead. Dynamic sources still pass through.
+
+- [#3160](https://github.com/iray-tno/hozo/pull/3160) [`d8a97a9`](https://github.com/iray-tno/hozo/commit/d8a97a92ad35f089d01465aeedde8990b34e47d9) Thanks [@iray-tno](https://github.com/iray-tno)! - Update the experimental NitroUI target and diagnostics to `nitro-ui-renderer@0.8.0` and `nitro-ui-bundler@0.8.0`. Generated JSX is unchanged. The renderer still lacks accessibility props, so Hozo continues to warn when it drops them.
+- Updated dependencies [[`193af80`](https://github.com/iray-tno/hozo/commit/193af808e6d6334b11f0651efe12e76be5669844), [`a7ebeaf`](https://github.com/iray-tno/hozo/commit/a7ebeafe5270a2c82fbf4e3b9a8eaff0948e9d4e), [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb), [`c60d0b9`](https://github.com/iray-tno/hozo/commit/c60d0b9e71ff2fd6f8193626bf1984105da7e61e), [`d8a97a9`](https://github.com/iray-tno/hozo/commit/d8a97a92ad35f089d01465aeedde8990b34e47d9)]:
+  - @hozo/compiler@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

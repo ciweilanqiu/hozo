@@ -1,5 +1,16 @@
 # @hozo/a2ui
 
+## 0.13.0
+
+### Patch Changes
+
+- Updated dependencies [[`5abf2c7`](https://github.com/iray-tno/hozo/commit/5abf2c74e62d8ee03f34c730417674c2e7cdc694), [`ff9e44d`](https://github.com/iray-tno/hozo/commit/ff9e44df896c3ab0782bf4f433c64d594e18b7a6), [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`c557ab6`](https://github.com/iray-tno/hozo/commit/c557ab687e025a59f8a73c2e8d3c98d207be0888), [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e), [`d28a0e4`](https://github.com/iray-tno/hozo/commit/d28a0e45c46a6cee1419227a945774fb567afe58), [`d8d638d`](https://github.com/iray-tno/hozo/commit/d8d638db6c580ea56d11e098c713bcd4b8d9b4b1), [`ea37aa8`](https://github.com/iray-tno/hozo/commit/ea37aa8d3cb9a7fe09bc22efb2ab7d7737a4bace), [`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb)]:
+  - @hozo/ui@0.13.0
+  - @hozo/core@0.13.0
+  - @hozo/charts@0.13.0
+  - @hozo/media@0.13.0
+  - @hozo/svg@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

@@ -1,5 +1,21 @@
 # @hozo/core
 
+## 0.13.0
+
+### Minor Changes
+
+- [#3204](https://github.com/iray-tno/hozo/pull/3204) [`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb) Thanks [@iray-tno](https://github.com/iray-tno)! - `CodeDiff`, `DataGrid`, `ImageAnnotator`, `ResourceScheduler` and `TraceWaterfall` take their words from `HozoI18nProvider`, and `hozoMessages` has the keys. `@hozo/core` now exports `useHozoMessage`, which resolves one of Hozo's strings, and `englishHozoMessage`, its English for code outside React.
+
+### Patch Changes
+
+- Updated dependencies [[`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb), [`df2fb7c`](https://github.com/iray-tno/hozo/commit/df2fb7c07afb8baa25b4133a4fd4fda620055c2e), [`c5100a2`](https://github.com/iray-tno/hozo/commit/c5100a2ef7818be347ceeb076345b147f362edfb)]:
+  - @hozo/patterns@0.13.0
+  - @hozo/primitives@0.13.0
+  - @hozo/behaviors@0.13.0
+  - @hozo/semantics@0.13.0
+  - @hozo/typography@0.13.0
+  - @hozo/engine@0.13.0
+
 ## 0.12.0
 
 ### Minor Changes

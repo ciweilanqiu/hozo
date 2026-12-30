@@ -1,5 +1,16 @@
 # @hozo/cli
 
+## 0.13.0
+
+### Patch Changes
+
+- [#3191](https://github.com/iray-tno/hozo/pull/3191) [`ee7e389`](https://github.com/iray-tno/hozo/commit/ee7e389477ae2620cae326792b9ecaee1f32645b) Thanks [@iray-tno](https://github.com/iray-tno)! - Add `hozo a11y-report <report>` (RFC 025) to render a static accessibility review report (Markdown or JSON) from a saved `hozo dry-fit --format json` or `hozo square --format json` report, mapping all 17 `A11Y_*`/`ARIA_*` diagnostics and 5 additional accessibility signals to WCAG 2.2 / WCAG2ICT review questions alongside scope gaps and an untested human review checklist.
+- Updated dependencies [[`193af80`](https://github.com/iray-tno/hozo/commit/193af808e6d6334b11f0651efe12e76be5669844), [`a7ebeaf`](https://github.com/iray-tno/hozo/commit/a7ebeafe5270a2c82fbf4e3b9a8eaff0948e9d4e), [`6dfd189`](https://github.com/iray-tno/hozo/commit/6dfd18982d84e8dd27a231b87aff4e1661e5617e), [`b446790`](https://github.com/iray-tno/hozo/commit/b4467905f8fee4f3790dea737aa43e208a519bbb), [`c60d0b9`](https://github.com/iray-tno/hozo/commit/c60d0b9e71ff2fd6f8193626bf1984105da7e61e), [`d8a97a9`](https://github.com/iray-tno/hozo/commit/d8a97a92ad35f089d01465aeedde8990b34e47d9)]:
+  - @hozo/compiler@0.13.0
+  - @hozo/migration-audit@0.13.0
+  - @hozo/tailwind@0.13.0
+  - @hozo/navigation@0.13.0
+
 ## 0.12.0
 
 ### Patch Changes

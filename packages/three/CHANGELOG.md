@@ -1,5 +1,13 @@
 # @hozo/three
 
+## 0.13.0
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @hozo/canvas@0.13.0
+  - @hozo/engine@0.13.0
+
 ## 0.12.0
 
 ### Minor Changes
